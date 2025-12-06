@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+section {
+    width: 100%;
+    height: auto;
+    /* border: solid red; */
+    background: #f0f0f0;
+    padding: 20px;
+    min-width: 320px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog {
+    width: 100%;
+    height: 180.5px;
+    /* border: solid; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 32px 0;
+    gap: 20px;
+
+}
+
+h1 {
+    font-weight: 400;
+    font-size: 32px;
+}
+
+.blog>p>span {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: black;
+    color: white;
+    padding: 3px 8px;
+}
+
+.menu {
+
+    width: 100%;
+    /* border: solid silver; */
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+
+}
+
+.heading {
+    width: 700px;
+    /* height: 100vh; */
+    /* border: solid rgb(207, 161, 101); */
+    flex-grow: 1;
+}
+
+
+.heading-content {
+    width: 100%;
+    height: 552, 83;
+    box-shadow: 0 0 1px 2px grey;
+    margin: 20px 0;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+
+}
+
+.heading-content>img {
+    width: 100%;
+    height: 284px;
+}
+
+.more {
+    width: 100%;
+    /* border: solid; */
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.name {
+    /* height: 60vh; */
+    width: 300px;
+    /* border: solid rgba(87, 88, 99, 0.795); */
+    flex-grow: 1;
+}
+
+.name_content {
+    width: 100%;
+    margin: 20px 0;
+    box-shadow: 0 0 1px 2px grey;
+    padding: 20px;
+}
+
+.name_content>img {
+    width: 100%;
+    height: 209px;
+}
+
+.arial {
+    /* align-items: center; */
+    background: black;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 10%;
+
+}
+
+.box2>.more>p>span {
+    /* align-items: center; */
+    background: black;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 10%;
+}
+
+.girl {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.post {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.post>h2 {
+    width: 100%;
+    background: rgba(128, 128, 128, 0.349);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.post_block {
+    width: 100%;
+    height: 82.5px;
+    border-bottom: groove 1px gray;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+}
+
+.post_block>p {
+    flex-grow: 1;
+}
+
+.post_block>img {
+    width: 50px;
+    height: 50px;
+
+}
+
+.post_block:hover {
+    background-color: rgb(191, 211, 211);
+
+
+}
+
+.tags {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+
+.tags>p {
+    background: rgba(128, 128, 128, 0.479);
+    gap: 5px;
+    padding: 3px 8px;
+    margin: 5px;
+}
+
+.tags>h2 {
+    width: 100%;
+    height: 70px;
+    background: rgba(128, 128, 128, 0.418);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+
+}
+
+#lor {
+    background: black;
+    color: wheat;
+}
+
+.footer {
+    width: 100%;
+    height: 179px;
+    padding: 32px 16px;
+    background: #616161;
+    margin: 16px 0 0;
+
+}
+
+button {
+    border: none;
+    margin: 0 0 16px;
+    padding: 15px 24px;
+
+}
+
+#prev {
+    background: gray;
+    color: rgba(0, 0, 0, 0.555);
+}
+
+#next,
+.next {
+    background: black;
+    color: white;
+}
+
+#prev:hover {
+    background: rgba(0, 0, 0, 0.226);
+    color: #928787;
+}
+
+#next:hover {
+    color: black;
+    background-color: white;
+}
+
+.footer>p {
+    margin: 10px 0 0;
+    display: flex;
+    color: rgb(255, 255, 255);
+
+}
+
+.footer>p>a {
+padding: 0 10px;
+    color: #ffffff;
+    text-decoration: none;
+
+}
